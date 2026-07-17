@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hey, I'm Mario 👋
 
 <!--
 **mario-daemon/mario-daemon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I'm an IT systems/networking guy from Spain. I also dabble in a little bit of programming (particularly with Python).
